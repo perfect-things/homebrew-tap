@@ -1,8 +1,8 @@
 # Written to perfect-things/homebrew-tap by the release workflow of perfect-things/onestage, which
 # fills in version and sha256. Edit it there, in .github/cask.rb.
 cask "onestage" do
-  version "0.2.0"
-  sha256 "51dcdff8622b8ab0b36f43c9873bb77541d0e8b2c6b6dd2a7f409cbe5b6251fe"
+  version "0.3.0"
+  sha256 "bf3a67cb5325a08400de7f147cc82f6d8bc43eed73c9302d597b82a9abc32a48"
 
   url "https://github.com/perfect-things/onestage/releases/download/v#{version}/OneStage-#{version}.zip"
   name "OneStage"
@@ -18,6 +18,8 @@ cask "onestage" do
   depends_on macos: :golden_gate
 
   app "OneStage.app"
+  # The app's binary is also its CLI (`onestage list`, `onestage help`).
+  binary "#{appdir}/OneStage.app/Contents/MacOS/OneStage", target: "onestage"
 
   # Self-signed, not notarized: strip the quarantine flag so Gatekeeper doesn't block launch.
   postflight_steps do
