@@ -1,8 +1,8 @@
 # Written to perfect-things/homebrew-tap by the release workflow of perfect-things/onestage, which
 # fills in version and sha256. Edit it there, in .github/cask.rb.
 cask "onestage" do
-  version "0.1.0"
-  sha256 "a4e9ad73be6844e4d67dab5ced172ce20f321f405643d074c9c5e31150f19bae"
+  version "0.2.0"
+  sha256 "51dcdff8622b8ab0b36f43c9873bb77541d0e8b2c6b6dd2a7f409cbe5b6251fe"
 
   url "https://github.com/perfect-things/onestage/releases/download/v#{version}/OneStage-#{version}.zip"
   name "OneStage"
