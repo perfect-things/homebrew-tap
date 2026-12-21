@@ -1,6 +1,6 @@
 cask "wicher" do
-  version "1.0.2"
-  sha256 "7c599ab8a0b6059b2c1621274f1d4399adc22f498756374069899600eb44efac"
+  version "1.0.3"
+  sha256 "586a3a96f401015123b16e68d60c1795212a3815c3cb54e1b3518982c07714a8"
 
   url "https://github.com/perfect-things/wicher/releases/download/v#{version}/Wicher-#{version}.zip"
   name "Wicher"
